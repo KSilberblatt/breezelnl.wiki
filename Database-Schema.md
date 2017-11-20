@@ -32,8 +32,8 @@
 | column name     | data type     | details                  |
 | --------------- |:-------------:| ------------------------:|
 | id              | integer       | not null, primary key    |
-| user_id         | integer       | not null, foreign key    |
-| spot_id         | integer       | not null, foreign key    |
+| user_id         | integer       | not null, indexed, foreign key    |
+| spot_id         | integer       | not null, indexed, foreign key    |
 | rating          | integer       | not null                 |
 | description     | text          | not null                 |
 | created_at      | datetime      | not null                 |
