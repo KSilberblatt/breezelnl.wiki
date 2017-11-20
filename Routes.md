@@ -15,14 +15,18 @@
 * `PATCH /api/reviews` - edits a review
 * `DELETE /api/reviews` - deletes a review
 Note: reviews does not include a GET route because we will have these routes render the api/spots/show.json.jbuilder view.
+### `bookings`
+* `GET /api/bookings/:id` - returns single booking
 ___________
 
 ## Frontend Routes
 
 * `/login`
 * `/signup`
-* `/feed` - chirp feed, homepage
+* `/feed` - spot feed, homepage
 * `/spots/:spotId` - spot profile
-* `/review/new` - create a review
-* `/review/:reviewId` - review show
-* `/review/:reviewId/edit` - update a review
+* `/reviews/new` - create a review
+* `/reviews/:reviewId` - review show
+* `/reviews/:reviewId/edit` - update a review
+* `/bookings/:bookingsId` - show a specific booking
+* `/user/bookings` - bookings feed for user
