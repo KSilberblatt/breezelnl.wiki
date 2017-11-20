@@ -38,3 +38,15 @@
 | description     | text          | not null                 |
 | created_at      | datetime      | not null                 |
 | updated_at      | datetime      | not null                 |
+
+## Bookings
+
+| column name     | data type     | details                  |
+| --------------- |:-------------:| ------------------------:|
+| id              | integer       | not null, primary key    |
+| user_id         | integer       | not null, indexed, foreign key    |
+| spot_id         | integer       | not null, indexed, foreign key    |
+| start_date      | datetime      | not null                 |
+| end_date        | datetime      | not null                 |
+| created_at      | datetime      | not null                 |
+| updated_at      | datetime      | not null                 |
