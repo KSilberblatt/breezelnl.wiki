@@ -4,9 +4,9 @@ Welcome to the breezelnl wiki!
 
 BreezeLnL Live
 
-* MVP list
-* Wireframes
-* Component Hierarchy 
-* Sample State 
-* Routes 
-* Schema
+* [MVP list](MVP\ list)
+* [Wireframes](Wireframes)
+* [Component Hierarchy](Component\ Hierarchy) 
+* [Sample State](Sample\ State)
+* [Routes](Routes) 
+* [Schema](Schema)
