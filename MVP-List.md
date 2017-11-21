@@ -9,19 +9,22 @@ BreezeLnL, an Airbnb clone, is an online marketplace for renting and leasing pla
 ### 3. Hosting on Heroku
 
 ### 4. Spots
-* Homes (spots) can be seen via profile as well as on a side map
+* Homes (spots) can be seen via profile show page
+* Homes will have an owner (user) 
+* Homes will have a be able to be an index item component
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
 ### 5. Bookings
 * Users (and demo user) can book available spots
+* Bookings can be seen by the user
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
 ### 6. Spots search (by location & availability) & Google Maps on search
-* Spots can be searched and seen via Google Maps API
+* Spots can be searched by name and location and seen via Google Maps API
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
