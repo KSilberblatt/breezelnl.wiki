@@ -21,7 +21,6 @@
 | address         | string        | not null, indexed, unique|
 | category        | string        | not null                 |
 | title           | string        | not null                 |
-| rating          | integer       | not null                 |
 | price           | integer       | not null                 |
 | description     | text          | not null                 |
 | created_at      | datetime      | not null                 |
