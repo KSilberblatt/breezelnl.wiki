@@ -18,6 +18,7 @@
 | column name     | data type     | details                  |
 | --------------- |:-------------:| ------------------------:|
 | id              | integer       | not null, primary key    |
+| owner_id        | integer       | not null, foreign key    |
 | address         | string        | not null, indexed, unique|
 | category        | string        | not null                 |
 | title           | string        | not null                 |
