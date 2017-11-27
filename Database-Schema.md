@@ -22,6 +22,7 @@
 | address         | string        | not null, indexed, unique|
 | category        | string        | not null                 |
 | title           | string        | not null                 |
+| image_url       | string        | not null                 |
 | price           | integer       | not null                 |
 | description     | text          | not null                 |
 | created_at      | datetime      | not null                 |
