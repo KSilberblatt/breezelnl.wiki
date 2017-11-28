@@ -1,5 +1,5 @@
 Welcome to the breezelnl wiki!
-`https://breeze-lnl.herokuapp.com`
+[BreezeLnL Heroku](https://breeze-lnl.herokuapp.com)
 
 # BreezeLnL Design Documents
 
